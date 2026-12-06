@@ -1,0 +1,16 @@
+# Evidence ID: E-___
+- Stage (official name):
+- Date/time:
+- Requirement IDs / task:
+- Codex surface (CLI/app/extension):
+- Actual model:
+- Actual reasoning effort (or not recorded):
+- Why this setting/capability fits the task:
+- Prompt (sanitized, exact where possible):
+- Actual output / action summary:
+- Files and diff:
+- Commands run and actual results:
+- Human review / accepted or rejected changes:
+- Risks / limitations:
+- Commit SHA or PR URL:
+- Screenshot/transcript/log paths:
