@@ -26,5 +26,6 @@ Scalability: hypothetical 100,000 businesses, 5,000 daily users. Performance: p9
 ## Scope
 MVP: one complete synthetic renewal journey with blocker, correction, policy answer, confirmation and mock payment. Extend with extraction, reminders and deployment; advanced multi-agent orchestration is optional if schedule permits.
 
-## Open questions
+## Open questions![alt text](image.png)
 Official contest stage names; applicable workshop deadline; hosting budget; exact demo policy rules; evaluation dataset. No stakeholder interviews have been conducted; requirements are author-defined assumptions.
+![alt text](image-1.png)![alt text](image-2.png)

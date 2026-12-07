@@ -3,7 +3,7 @@
 Independent solo portfolio project inspired by government licensing workflows. All business records, policies, fees and payments are synthetic. Not affiliated with or deployed by Ajman DED.
 
 ## Status
-Design discussed in ChatGPT; implementation, Codex sessions, tests and deployment are not yet evidenced. This repository starter is a documentation scaffold, not a runnable release.
+Initial design discussions took place in ChatGPT. The [E-001 Codex session](evidence/E-001-understand/session.md) records the Understand analysis, the owner's decisions and the requirements update for review. The repository is a documentation scaffold. Implementation, test execution and deployment remain pending.
 
 ## Documentation
 - [Problem and requirements](docs/01-understand/requirements.md)
